@@ -2,7 +2,7 @@
 
 set -eu
 
-OPAM_SWITCH=5.4.1
+OPAM_SWITCH=5.5.0
 
 apk add bash g++ git gmp-dev make opam rlwrap
 opam init --bare --disable-sandboxing --yes --confirm-level=unsafe-yes --disable-shell-hook
